@@ -1,0 +1,15 @@
+{
+  "outcome": "body_mass_g",
+  "predictors": [
+    "bill_length_mm",
+    "flipper_length_mm"
+  ],
+  "n_rows_used": 281,
+  "r_squared": 0.7531986329687013,
+  "adj_r_squared": 0.7514230835655984,
+  "intercept": -5631.9213888688155,
+  "coefficients": {
+    "bill_length_mm": 4.477947883455269,
+    "flipper_length_mm": 48.009795491882336
+  }
+}
